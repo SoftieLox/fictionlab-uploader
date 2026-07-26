@@ -1,0 +1,17 @@
+{
+  "title": "A Quiet Observatory",
+  "description": "Spend one strange night cataloguing stars that have begun answering questions.",
+  "backstory": "High above a sleeping coastal town, an old observatory receives impossible signals from stars absent from every chart. {{user}} begins the night shift as the telescope writes a question in frost across its own lens.",
+  "tags": ["mystery"],
+  "greetings": ["The telescope turns by itself. A line of frost appears: \"Will you answer me?\""],
+  "lore": [],
+  "settings": {
+    "separate_user_character": true,
+    "public_scenario": false
+  },
+  "action": "draft",
+  "target": {
+    "mode": "create",
+    "existing_title": null
+  }
+}

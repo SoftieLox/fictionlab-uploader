@@ -1,0 +1,31 @@
+{
+  "title": "The Glass Concord",
+  "description": "Negotiate a fragile peace among rival houses before a magical treaty shatters at dawn.",
+  "backstory": "The Glass Concord gathers beneath a suspended crystal dome to renew a treaty that has prevented war for a century. Tonight the treaty has begun cracking from within, and {{user}} is the only neutral witness trusted by every faction.",
+  "tags": ["fantasy", "politics"],
+  "greetings": ["A fracture races across the treaty crystal. Every delegate turns toward you."],
+  "custom_lore_types": [
+    {
+      "name": "Faction",
+      "purpose": "Political groups with competing objectives."
+    }
+  ],
+  "lore": [
+    {
+      "type": "Faction",
+      "name": "The Ember House",
+      "summary": "Activates when Ember politics or agents matter.",
+      "content": "A militant house seeking control of the treaty's enforcement mechanism.",
+      "priority": 3
+    }
+  ],
+  "settings": {
+    "separate_user_character": true,
+    "public_scenario": false
+  },
+  "action": "draft",
+  "target": {
+    "mode": "create",
+    "existing_title": null
+  }
+}

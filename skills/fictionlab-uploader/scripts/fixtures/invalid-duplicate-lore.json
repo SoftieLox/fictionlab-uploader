@@ -1,0 +1,14 @@
+{
+  "title": "Duplicate Test",
+  "description": "This fixture intentionally contains duplicate lore identities for validation testing.",
+  "backstory": "This intentionally long test backstory exists only to ensure the validator reaches the duplicate lore identity check without failing an unrelated minimum length requirement first.",
+  "tags": [],
+  "greetings": [],
+  "lore": [
+    {"type": "Character", "name": "Echo", "content": "First entry.", "priority": 3},
+    {"type": "character", "name": "echo", "content": "Duplicate entry.", "priority": 3}
+  ],
+  "settings": {},
+  "action": "draft",
+  "target": {"mode": "create", "existing_title": null}
+}

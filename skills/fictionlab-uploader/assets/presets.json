@@ -1,0 +1,35 @@
+{
+  "private-draft": {
+    "action": "draft",
+    "settings": {
+      "public_scenario": false,
+      "sensitive_content": false,
+      "hide_scenario_prompts": false
+    }
+  },
+  "public-standard": {
+    "action": "publish",
+    "settings": {
+      "public_scenario": true,
+      "sensitive_content": false,
+      "allow_commenting": true,
+      "allow_story_customization": true
+    }
+  },
+  "public-18-plus": {
+    "action": "publish",
+    "settings": {
+      "public_scenario": true,
+      "sensitive_content": true,
+      "allow_commenting": true
+    }
+  },
+  "private-playtest": {
+    "action": "draft",
+    "settings": {
+      "public_scenario": false,
+      "allow_story_customization": true,
+      "hide_scenario_prompts": false
+    }
+  }
+}

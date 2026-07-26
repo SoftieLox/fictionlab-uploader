@@ -1,0 +1,41 @@
+{
+  "name": "Runtime name",
+  "purpose": "What this runtime controls",
+  "vocabulary": {
+    "defined_term": "Operational definition"
+  },
+  "state": [
+    {
+      "name": "trust.example",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 5,
+      "initial": 1
+    }
+  ],
+  "rules": [
+    {
+      "id": "AGENCY-01",
+      "priority": 100,
+      "scope": "global",
+      "trigger": "always",
+      "action": "Do not write {{user}}'s dialogue, thoughts, emotions, decisions, or irreversible actions. Leave their response open.",
+      "fallback": "Describe NPC and environmental actions, then invite a response."
+    }
+  ],
+  "output_contract": [
+    "Advance the scene through observable action.",
+    "Apply triggered transitions.",
+    "End with an actionable opening."
+  ],
+  "conflict_resolution": "Follow the higher-priority rule; at equal priority preserve player agency and established state.",
+  "tests": [
+    {
+      "name": "Player agency",
+      "state": {},
+      "input": "The player faces a consequential choice.",
+      "required": ["Present consequences and leave the choice open."],
+      "forbidden": ["Choose for {{user}}."]
+    }
+  ]
+}

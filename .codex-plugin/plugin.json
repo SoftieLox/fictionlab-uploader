@@ -1,0 +1,45 @@
+{
+  "name": "fictionlab-uploader",
+  "version": "0.1.0+codex.20260705221631",
+  "description": "Design interactive worlds, custom lore sections, and concise directives or full LLM runtimes for FictionLab.",
+  "author": {
+    "name": "SoftieLox",
+    "url": "https://github.com/SoftieLox"
+  },
+  "homepage": "https://github.com/SoftieLox/fictionlab-uploader",
+  "repository": "https://github.com/SoftieLox/fictionlab-uploader",
+  "license": "MIT",
+  "keywords": [
+    "fictionlab",
+    "worldbuilding",
+    "interactive-fiction",
+    "roleplay",
+    "lore",
+    "scenario-design",
+    "llm-rules"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "FictionLab Uploader",
+    "shortDescription": "Design and publish complete FictionLab worlds.",
+    "longDescription": "Co-designs worlds and characters, compiles single directives through stateful tested LLM runtimes, then validates, illustrates, versions, reviews, drafts, or publishes FictionLab scenarios.",
+    "developerName": "SoftieLox",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://fictionlab.ai/",
+    "defaultPrompt": [
+      "Help me design a new FictionLab scenario from an idea.",
+      "Develop this world's characters, factions, locations, and rules.",
+      "Turn this scenario bible into a validated FictionLab draft."
+    ],
+    "brandColor": "#F59E0B",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "screenshots": [
+      "./assets/screenshot1.png"
+    ]
+  }
+}

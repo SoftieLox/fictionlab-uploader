@@ -1,0 +1,22 @@
+{
+  "routes": [
+    "/create-simple-scenario",
+    "/create-scenario"
+  ],
+  "full_creator": [
+    "Scenario Name",
+    "Description",
+    "Backstory",
+    "Upload Image File",
+    "Save as Draft"
+  ],
+  "settings": [
+    "Force Character",
+    "Separate User Character",
+    "Sensitive Content (18+)",
+    "Public Scenario",
+    "Allow Story Customization",
+    "Hide Scenario Prompts",
+    "Allow Commenting"
+  ]
+}
